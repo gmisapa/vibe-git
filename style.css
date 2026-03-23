@@ -1,1 +1,93 @@
-/* Add styles here */
+:root {
+    --primary-color: #0d6efd; /* Bootstrap Primary Blue */
+    --background-color: #f8f9fa; /* Light Gray */
+    --font-color: #212529; /* Dark Gray */
+    --white: #ffffff;
+    --lotto-ball-size: 50px;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--background-color);
+    color: var(--font-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    background-color: var(--white);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    width: 95%;
+    max-width: 600px;
+}
+
+h1 {
+    color: var(--primary-color);
+    margin-bottom: 30px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+#lotto-btn {
+    padding: 15px 40px;
+    background: linear-gradient(45deg, #0d6efd, #0dcaf0);
+    color: var(--white);
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 1.2em;
+    font-weight: 600;
+    margin-bottom: 40px;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(13, 110, 253, 0.4);
+}
+
+#lotto-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(13, 110, 253, 0.5);
+}
+
+.lotto-numbers-container {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.lotto-row {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.lotto-ball {
+    width: var(--lotto-ball-size);
+    height: var(--lotto-ball-size);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--white);
+    font-size: 1.5em;
+    font-weight: 700;
+    box-shadow: inset -5px -5px 10px rgba(0,0,0,0.2), 0 2px 5px rgba(0,0,0,0.15);
+    transition: transform 0.2s ease;
+}
+
+.lotto-ball:hover {
+    transform: scale(1.1);
+}
+
+/* Lotto Ball Colors */
+.color-1 { background: linear-gradient(135deg, #ffc107, #ff9800); } /* Yellow */
+.color-2 { background: linear-gradient(135deg, #0dcaf0, #0d6efd); } /* Blue */
+.color-3 { background: linear-gradient(135deg, #dc3545, #b02a37); } /* Red */
+.color-4 { background: linear-gradient(135deg, #6c757d, #495057); } /* Gray */
+.color-5 { background: linear-gradient(135deg, #198754, #146c43); } /* Green */
